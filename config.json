@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "reviewAfterSessions": 5,
+  "ads": {
+    "enabled": true,
+    "banner": true,
+    "interstitial": true,
+    "interstitialAfterSessions": 3,
+    "interstitialMinGapSeconds": 240,
+    "interstitialMaxPerSession": 4
+  }
+}
