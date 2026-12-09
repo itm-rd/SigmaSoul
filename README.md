@@ -1,3 +1,3 @@
-# Fitrova AI website
+# Sigma Soul website
 
-GitHub Pages site for the Fitrova AI Android app: home page, privacy policy and the app's online settings file (config.json).
+GitHub Pages site for the Sigma Soul Android app: home page, privacy policy and the app's online settings file (config.json).
